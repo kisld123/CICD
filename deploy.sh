@@ -20,7 +20,7 @@ LAST_IMAGE_FILE="${STATE_DIR}/.last_image"
 
 IMAGE="${1:?用法 $0 $HARBOR_URL/cicd/}"
 
-log(){echo "[$(date '+%F %T')] $*";}
+log(){ echo "[$(date '+%F %T')] $*"; }
 mkdir -p "$STATE_DIR"
 
 # 1. 记录当前镜像
