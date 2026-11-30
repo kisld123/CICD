@@ -15,7 +15,7 @@ HARBOR_URL="harbor.com"
 HARBOR_USER="${HARBOR_USER:-}"
 HARBOR_PASS="${HARBOR_PASS:-}" 
  
-STATE_DIR="/opt/web"
+STATE_DIR="./state"
 LAST_IMAGE_FILE="${STATE_DIR}/.last_image" 
 
 IMAGE="${1:?用法 $0 $HARBOR_URL/cicd/}"
